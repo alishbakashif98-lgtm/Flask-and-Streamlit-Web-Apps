@@ -31,7 +31,7 @@ Hands-on practice applications and REST APIs built with **Flask** and **Streamli
 
 1. **Clone the repository and install dependencies:**
 ```bash
-git clone [https://github.com/alishbakashif98-lgtm/Flask-and-Streamlit-Web-Apps.git](https://github.com/alishbakashif98-lgtm/Flask-and-Streamlit-Web-Apps.git)
+git clone https://github.com/alishbakashif98-lgtm/Flask-and-Streamlit-Web-Apps.git
 cd Flask-and-Streamlit-Web-Apps
 pip install -r requirements.txt
 ```
