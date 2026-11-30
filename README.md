@@ -29,15 +29,21 @@ Hands-on practice applications and REST APIs built with **Flask** and **Streamli
 
 ## How to Run Locally
 
-1. Clone the repository and install dependencies:
-   git clone https://github.com/alishbakashif98-lgtm/Flask-and-Streamlit-Web-Apps.git
-   cd Flask-and-Streamlit-Web-Apps
-   pip install -r requirements.txt
+1. **Clone the repository and install dependencies:**
+```bash
+git clone [https://github.com/alishbakashif98-lgtm/Flask-and-Streamlit-Web-Apps.git](https://github.com/alishbakashif98-lgtm/Flask-and-Streamlit-Web-Apps.git)
+cd Flask-and-Streamlit-Web-Apps
+pip install -r requirements.txt
+```
 
-2. Run a Flask app:
-   cd 15-Flask/flask
-   python app.py
+2. **Run a Flask app:**
+```bash
+cd 15-Flask/flask
+python app.py
+```
 
-3. Run a Streamlit app:
-   cd 16-Streamlit
-   streamlit run classification.py
+3. **Run a Streamlit app:**
+```bash
+cd 16-Streamlit
+streamlit run classification.py
+```
