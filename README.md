@@ -16,7 +16,10 @@ Hands-on practice applications and REST APIs built with **Flask** and **Streamli
 * `app.py` — Basic Streamlit layout, text elements, and DataFrame display
 * `widgets.py` — Interactive input controls (sliders, selectboxes, text inputs, file uploaders) with `sampledata.csv`
 * `classification.py` — Interactive Iris flower species prediction app powered by a Random Forest Classifier
-* `streamlit.ipynb` — Exploratory notes and testing notebook
+
+### 3. `Mini-Projects/` — Beginner Practice Apps
+* **`Streamlit/bill_splitter/`** (`app.py`) — Simple bill splitter app using a number input box and a slider
+* **`flask/marks_checker/`** (`app.py` & `templates/index.html`) — Basic pass/fail marks checker using an HTML form, Flask routing, and Jinja2
 
 ---
 
@@ -46,4 +49,15 @@ python app.py
 ```bash
 cd 16-Streamlit
 streamlit run classification.py
+```
+
+4. **Run the Mini-Projects:**
+```bash
+# Streamlit Bill Splitter
+cd Mini-Projects/Streamlit/bill_splitter
+streamlit run app.py
+
+# Flask Marks Checker
+cd Mini-Projects/flask/marks_checker
+python app.py
 ```
